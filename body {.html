@@ -1,0 +1,205 @@
+body {
+        font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
+        background-color: var(--background-color);
+        color: var(--text-color);
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    /* 로그인 섹션 */
+    .auth-container {
+        background: var(--chat-bg);
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        width: 90%;
+        max-width: 400px;
+        text-align: center;
+    }
+
+    .auth-container h2 {
+        color: var(--primary-color);
+        margin-bottom: 10px;
+    }
+
+    .input-group {
+        margin-bottom: 15px;
+        text-align: left;
+    }
+
+    .input-group label {
+        display: block;
+        font-size: 14px;
+        font-weight: bold;
+        margin-bottom: 5px;
+        color: #666;
+    }
+
+    .input-group input {
+        width: 100%;
+        padding: 12px;
+        border: 2px solid #E4E7EB;
+        border-radius: 10px;
+        box-sizing: border-box;
+        font-size: 16px;
+    }
+
+    .input-group input:focus {
+        border-color: var(--primary-color);
+        outline: none;
+    }
+
+    .btn-submit {
+        background-color: var(--primary-color);
+        color: white;
+        border: none;
+        padding: 14px;
+        width: 100%;
+        border-radius: 10px;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    .btn-submit:hover {
+        background-color: #5544D2;
+    }
+
+    /* 챗봇 인터페이스 섹션 */
+    .chat-container {
+        display: none;
+        width: 95%;
+        max-width: 800px;
+        height: 85vh;
+        background: var(--chat-bg);
+        border-radius: 25px;
+        box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+        overflow: hidden;
+        flex-direction: column;
+    }
+
+    .chat-header {
+        background-color: var(--primary-color);
+        color: white;
+        padding: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .chat-header h3 { margin: 0; font-size: 20px; }
+    .student-badge { background: rgba(255,255,255,0.2); padding: 5px 12px; border-radius: 15px; font-size: 14px; }
+
+    .chat-messages {
+        flex: 1;
+        padding: 20px;
+        overflow-y: auto;
+        background-color: #F1F2F6;
+    }
+
+    .message {
+        display: flex;
+        margin-bottom: 20px;
+        animation: fadeIn 0.3s ease-in-out;
+    }
+
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+    .message.bot { justify-content: flex-start; }
+    .message.user { justify-content: flex-end; }
+
+    .bubble {
+        max-width: 75%;
+        padding: 15px 20px;
+        border-radius: 20px;
+        font-size: 16px;
+        line-height: 1.6;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+        word-break: break-word;
+    }
+
+    .message.bot .bubble {
+        background-color: white;
+        color: var(--text-color);
+        border-top-left-radius: 2px;
+    }
+
+    .message.user .bubble {
+        background-color: var(--primary-color);
+        color: white;
+        border-top-right-radius: 2px;
+    }
+
+    /* 마크다운 내 주석 상자 예쁘게 꾸미기 */
+    .bubble blockquote {
+        background: #FFF9DB;
+        border-left: 4px solid #FAB005;
+        margin: 10px 0;
+        padding: 12px;
+        border-radius: 6px;
+        font-size: 14px;
+        color: #495057;
+    }
+
+    .bubble ul, .bubble ol {
+        padding-left: 20px;
+    }
+
+    .bubble li {
+        margin-bottom: 5px;
+    }
+
+    .chat-input-area {
+        padding: 20px;
+        background: white;
+        border-top: 1px solid #E4E7EB;
+        display: flex;
+        gap: 10px;
+    }
+
+    .chat-input-area textarea {
+        flex: 1;
+        border: 2px solid #E4E7EB;
+        border-radius: 12px;
+        padding: 12px;
+        font-size: 16px;
+        resize: none;
+        height: 24px;
+    }
+
+    .chat-input-area textarea:focus { border-color: var(--primary-color); outline: none; }
+
+    .btn-send {
+        background-color: var(--primary-color);
+        color: white;
+        border: none;
+        padding: 0 20px;
+        border-radius: 12px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .btn-export {
+        background-color: #2ECC71;
+        color: white;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 10px;
+        font-weight: bold;
+        font-size: 14px;
+        cursor: pointer;
+        margin-left: 10px;
+        transition: 0.2s;
+        box-shadow: 0 4px 6px rgba(46, 204, 113, 0.2);
+    }
+
+    .btn-export:hover {
+        background-color: #27AE60;
+        transform: translateY(-1px);
+    }
+</style>
