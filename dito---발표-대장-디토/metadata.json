@@ -1,0 +1,6 @@
+{
+  "name": "Dito - 발표 대장 디토",
+  "description": "5학년 학생들이 발표 계획서, PPT 슬라이드, 카드뉴스 보고서를 기획하고 쉽게 기획안을 저작할 수 있도록 돕는 인공지능 학습 도우미",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
